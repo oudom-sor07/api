@@ -1,0 +1,86 @@
+[
+    {
+    "id":1,
+    "image":"https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/d7/7a/44/flamingo-fast-food.jpg?w=800&h=-1&s=1",
+    "title":"Burger",
+    "dis":"Recommended food for you babe",
+    "price":5.99
+    },
+    {
+    "id":2,
+    "image":"https://recipe1.ezmember.co.kr/cache/recipe/2018/12/12/6d6941d611d34c90c5dc19f4d67c857a1.jpg",
+    "title":"Sandwhich",
+    "dis":"Recommended food for you babe",
+    "price":3.99
+    },
+    {
+    "id":3,
+    "image":"https://www.thespruceeats.com/thmb/VRlUl0oVRrXHLYVBa8B7OJ_9erY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Rosemary-Salmon-56a47ebf3df78cf77282b4a1.jpg",
+    "title":"Stack Salmon",
+    "dis":"Recommended food for you babe",
+    "price":7.99
+    },
+    {
+    "id":4,
+    "image":"https://www.thespruceeats.com/thmb/VRlUl0oVRrXHLYVBa8B7OJ_9erY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Rosemary-Salmon-56a47ebf3df78cf77282b4a1.jpg",
+    "title":"Fish Ah Mok",
+    "dis":"Recommended food for you babe",
+    "price":6.99
+    },
+    {
+    "id":5,
+    "image":"https://cwsglobal.org/wp-content/uploads/2017/11/sticky-rice-Cakes-recipe-header2-1024x768.jpg",
+    "title":"Sticky Rice Cake",
+    "dis":"Recommended food for you babe",
+    "price":9.99
+    },
+    {
+    "id":6,
+    "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8KK15JLCooihCs1pTTcUvHEE2qtHGWrMGMw&s",
+    "title":"Nom banh Jok",
+    "dis":"Recommended food for you babe",
+    "price":10.99
+    },
+    {
+    "id":7,
+    "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8KK15JLCooihCs1pTTcUvHEE2qtHGWrMGMw&s",
+    "title":"Teuk Kreung",
+    "dis":"Recommended food for you babe",
+    "price":8.99
+    },
+    {
+    "id":8,
+    "image":"https://cambodiatravel.com/images/2020/10/Beef-Lok-Lak-cambodia.jpg",
+    "title":"Lok lak Sach Ko",
+    "dis":"Recommended food for you babe",
+    "price":12.99
+    },
+    {
+    "id":9,
+    "image":"https://hanoivoyage.com/uploads/Blogs/Cambodia/Visit-Cambodia/cuisine/cambodia-food-03.webp",
+    "title":"Bay Cha Prahok Kteas",
+    "dis":"Recommended food for you babe",
+    "price":20.99
+    },
+    {
+    "id":10,
+    "image":"https://media.cnn.com/api/v1/images/stellar/prod/191122151358-4-bai-sach-chrouk-lina-goldberg.jpg?q=w_1110,c_fill",
+    "title":"Bay Cha Sach Chrouk",
+    "dis":"Recommended food for you babe",
+    "price":13.99
+    },
+    {
+    "id":11,
+    "image":"https://travel-buddies.com/wp-content/uploads/2024/10/1_khmer-food-culture-cooking-class-in-kampot.jpg",
+    "title":"Plea Sach KO",
+    "dis":"Recommended food for you babe",
+    "price":18.99
+    },
+    {
+    "id":12,
+    "image":"https://sokkhak-river.com/wp-content/uploads/2024/11/7.jpg",
+    "title":"Morn Dot Teuk Kmum",
+    "dis":"Recommended food for you babe",
+    "price":18.99
+    }
+]
